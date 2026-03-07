@@ -1,6 +1,6 @@
 # From USB to C2
 
-This repository contains scripts and configurations from my DEFCON workshop.  
+This repository contains scripts and configurations from my DEFCON 33 workshop at the Red Team Village.  
 It demonstrates an attack chain that begins with a BadUSB for initial access, then uses a custom PowerShell stager to gather host information. That information is used to identify and exploit unquoted service file path vulnerabilities in Windows. Once exploited, the final payload delivered was a Mythic C2 agent.
 
 ## Infrastructure
